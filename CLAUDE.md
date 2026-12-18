@@ -14,7 +14,7 @@ One solution `src/PortScanner.sln` with exactly two projects:
 - `src/PortScanner/PortScanner.csproj`, `OutputType` `WinExe`, `UseWindowsForms`,
   `ApplicationIcon` `Radar.ico`, `RuntimeIdentifiers` `win-x64`.
 - `src/PortScanner.Tests/PortScanner.Tests.csproj`, MSTest, added in version 1.0.8.0. It targets
-  `net10.0-windows` and sets `UseWindowsForms` as well, because it references the Windows Forms
+  `net11.0-windows` and sets `UseWindowsForms` as well, because it references the Windows Forms
   executable above.
 
 Layout inside `src/PortScanner`:
@@ -71,7 +71,7 @@ dotnet build src/PortScanner.sln -c Release
 dotnet test src/PortScanner.sln -c Release
 ```
 
-- Single target framework `net10.0-windows` in both projects, no multi-targeting.
+- Single target framework `net11.0-windows` in both projects, no multi-targeting.
   `RuntimeIdentifiers` is `win-x64`.
 - All build properties live directly in the two `.csproj` files and are duplicated there. There is
   **no** `Directory.Build.props` in this repository.
